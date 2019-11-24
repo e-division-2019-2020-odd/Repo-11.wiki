@@ -36,12 +36,12 @@
 # BILL OF MATERIALS
 |SL NO|Part Name|Material with which the part is made up of|Description about part|Quantity required|Fabrication process if needed|
 |--|--|--|--|--|--|
-|1|Main body|-|-|-|-|
+|1|Main body|Foam Sheet|-|15cm*22cm|Cutting|
 |2|Robotic arm|-|-|-|-|
 |3|Claw |-|-|-|-|
-|4|DC Motor|-|-|-|-|
+|4|DC Motor|-|-|4|-|
 |5|Servo|-|-|-|-|
 |6|Stepper|-|-|-|-|
-|7|wheel|-|-|-|-|
+|7|wheel|Rubber|-|4|-|
 |8|Motor Drivers|-|-|-|-|
 |9|Micro Controller|-|-|-|-|
