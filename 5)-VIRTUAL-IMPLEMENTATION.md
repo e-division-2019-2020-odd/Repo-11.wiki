@@ -46,3 +46,7 @@
 |8|Bread Board|-|-|1|-|
 |9|Bluetooth module|-|HC05/06|1|-|
 |10|Jumper wire|-|Male toFemale|30|-|
+|11|L-clamp|-|-|8|cutting|
+|12|M4-Nut and bolt|-|15mm|30|-|
+|13|M3-Nut and bolt|-|60mm|20|-|
+|14|M5-Nut and bolt|-|30mm|5|-|
