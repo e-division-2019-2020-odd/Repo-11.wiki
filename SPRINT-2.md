@@ -99,27 +99,43 @@ myservo2.attach(3);
 void loop() {
 
 digitalWrite(7,HIGH);
+
 digitalWrite(8,HIGH);
+
 digitalWrite(9,LOW);
+
 digitalWrite(11,LOW);
+
 delay(500);
 
 digitalWrite(7,HIGH);
+
 digitalWrite(8,LOW);
+
 digitalWrite(9,LOW);
+
 digitalWrite(11,LOW);
+
 delay(500);
 
 digitalWrite(7,LOW);
+
 digitalWrite(8,HIGH);
+
 digitalWrite(9,LOW);
+
 digitalWrite(11,LOW);
+
 delay(500);
 
 digitalWrite(7,LOW);
+
 digitalWrite(8,LOW);
+
 digitalWrite(9,HIGH);
+
 digitalWrite(11,HIGH);
+
 delay(500);
 
 for (pos1 = 0; pos1 <= 30; pos1 += 1)
