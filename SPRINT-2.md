@@ -103,21 +103,25 @@ digitalWrite(8,HIGH);
 digitalWrite(9,LOW);
 digitalWrite(11,LOW);
 delay(500);
+
 digitalWrite(7,HIGH);
 digitalWrite(8,LOW);
 digitalWrite(9,LOW);
 digitalWrite(11,LOW);
 delay(500);
+
 digitalWrite(7,LOW);
 digitalWrite(8,HIGH);
 digitalWrite(9,LOW);
 digitalWrite(11,LOW);
 delay(500);
+
 digitalWrite(7,LOW);
 digitalWrite(8,LOW);
 digitalWrite(9,HIGH);
 digitalWrite(11,HIGH);
 delay(500);
+
 for (pos1 = 0; pos1 <= 30; pos1 += 1)
 {myservo1.write(pos1);
 delay(15);}
@@ -143,5 +147,5 @@ myservo2.write(pos2); delay(15); }
 
 }
 
-FUNCTIONALITY TEST
+### FUNCTIONALITY TEST
 Both the sub-system worked on this function.
