@@ -36,12 +36,13 @@
 # BILL OF MATERIALS
 |SL NO|Part Name|Material with which the part is made up of|Description about part|Quantity required|Fabrication process if needed|
 |--|--|--|--|--|--|
-|1|Main body|Foam Sheet|-|15cm*22cm|Cutting|
-|2|Robotic arm|-|-|-|-|
-|3|Claw |-|-|-|-|
-|4|DC Motor|-|-|4|-|
-|5|Servo|-|-|-|-|
-|6|Stepper|-|-|-|-|
-|7|wheel|Rubber|-|4|-|
-|8|Motor Drivers|-|-|-|-|
-|9|Micro Controller|-|-|-|-|
+|1|Main body|Foam Sheet|High density(10mm)|40cm*35cm|Cutting|
+|2|Robotic arm|Acrylic sheet|Tough, high strength|30*30cm(4mm)|Laser cutting|
+|3|Gripper |Acrylic sheet|Tough, high strength|20*20cm(5mm)|Laser cutting|
+|4|DC Motor|-|12V 45rpm|4|-|
+|5|Servo|-|SG 90|2|-|
+|6|Arduino|-|ARDUINO MEGA 2560|1|-|
+|7|Wheel|Rubber|40*20|4|-|
+|8|Bread Board|-|-|1|-|
+|9|Bluetooth module|-|HC05/06|1|-|
+|10|Jumper wire|-|Male toFemale|30|-|
