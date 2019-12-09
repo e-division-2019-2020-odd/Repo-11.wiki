@@ -165,3 +165,6 @@ myservo2.write(pos2); delay(15); }
 
 ### FUNCTIONALITY TEST
 Both the sub-system worked on this function.
+
+IMAGE
+![](https://github.com/anandgouda/Anandgouda/blob/master/SAVE_20191209_140412.jpg?raw=true)
