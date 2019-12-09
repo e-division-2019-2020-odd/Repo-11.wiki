@@ -52,4 +52,4 @@
 |14|M5-Nut and bolt|-|30mm|5|-|
 
 
-[itp file](https://github.com/anandgouda/Anandgouda/blob/master/final_assembly.zip)
+[3D MODELLING ITP FILE](https://github.com/anandgouda/Anandgouda/blob/master/final_assembly.zip)
