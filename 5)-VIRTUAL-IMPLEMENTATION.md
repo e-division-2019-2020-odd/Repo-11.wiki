@@ -50,3 +50,6 @@
 |12|M4-Nut and bolt|-|15mm|30|-|
 |13|M3-Nut and bolt|-|60mm|20|-|
 |14|M5-Nut and bolt|-|30mm|5|-|
+
+
+![](final_assembly.zip)
